@@ -1,0 +1,4 @@
+container_code,iso_size_type,name,external_length_mm,external_width_mm,external_height_mm,internal_length_mm,internal_width_mm,internal_height_mm,cubic_capacity_cbm,cubic_capacity_cuft,typical_tare_kg,max_gross_weight_kg,typical_max_payload_kg,eur1_pallets_single_tier,gma_us_pallets_single_tier,standard_reference
+20DV,22G1,20ft Standard Dry Container (20' DV),6058,2438,2591,5898,2352,2390,33.1,1170,2200,30480,28280,11,9-10,ISO 668 Series 1 (1CC)
+40DV,42G1,40ft Standard Dry Container (40' DV),12192,2438,2591,12032,2352,2390,67.6,2387,3700,30480,26780,24-25,20-21,ISO 668 Series 1 (1AA)
+40HC,45G1,40ft High Cube Dry Container (40' HC / HQ),12192,2438,2896,12032,2352,2697,76.3,2694,3900,30480,26580,24-25,20-21,"ISO 668 Series 1 (1AAA); select units rated 32,500 kg MGW — verify CSC plate"

@@ -1,0 +1,5 @@
+mode_id,transport_mode,metric_divisor_cm3_per_kg,kg_per_cbm,imperial_divisor_in3_per_lb,chargeable_basis,typical_carriers,standard_reference
+air_freight_iata_standard,Air Freight (Standard IATA),6000,166.67,166,"max(actual_gross_weight_kg, (L_cm * W_cm * H_cm) / 6000)",IATA scheduled air cargo airlines and general air freight forwarders,"IATA Cargo Services Conference Resolution 502 (6,000 cm³/kg)"
+air_express_courier,Air Express / International Courier,5000,200.0,139,"max(actual_gross_weight_kg, (L_cm * W_cm * H_cm) / 5000)","DHL Express, FedEx International, UPS Worldwide Express","Express integrator DIM divisor standard (5,000 cm³/kg / 139 in³/lb)"
+ocean_lcl_wm,Ocean Freight LCL (Weight/Measure),1000,1000.0,,"max(actual_weight_metric_tons, volume_cbm) in Revenue Tons (W/M 1:1)",NVOCC and ocean LCL consolidators worldwide,"Standard maritime LCL W/M convention (1 CBM = 1,000 kg)"
+road_ltl_europe,Road Freight LTL (European Volumetric Standard),3000,333.33,,"max(actual_weight_kg, volume_cbm * 333.33)",European cross-border LTL road freight networks,Standard EU road freight volumetric ratio (1 CBM = 333 kg)

@@ -1,0 +1,77 @@
+{
+  "dataset": "air-sea-freight-chargeable-weight-2026",
+  "version": "2026-12-25",
+  "license": "CC0-1.0",
+  "canonical_tool": "https://cargosums.com/",
+  "divisors": [
+    {
+      "mode_id": "air_freight_iata_standard",
+      "transport_mode": "Air Freight (Standard IATA)",
+      "metric_divisor_cm3_per_kg": 6000,
+      "kg_per_cbm": 166.67,
+      "imperial_divisor_in3_per_lb": 166,
+      "chargeable_basis": "max(actual_gross_weight_kg, (L_cm * W_cm * H_cm) / 6000)",
+      "typical_carriers": "IATA scheduled air cargo airlines and general air freight forwarders",
+      "standard_reference": "IATA Cargo Services Conference Resolution 502 (6,000 cm³/kg)"
+    },
+    {
+      "mode_id": "air_express_courier",
+      "transport_mode": "Air Express / International Courier",
+      "metric_divisor_cm3_per_kg": 5000,
+      "kg_per_cbm": 200.0,
+      "imperial_divisor_in3_per_lb": 139,
+      "chargeable_basis": "max(actual_gross_weight_kg, (L_cm * W_cm * H_cm) / 5000)",
+      "typical_carriers": "DHL Express, FedEx International, UPS Worldwide Express",
+      "standard_reference": "Express integrator DIM divisor standard (5,000 cm³/kg / 139 in³/lb)"
+    },
+    {
+      "mode_id": "ocean_lcl_wm",
+      "transport_mode": "Ocean Freight LCL (Weight/Measure)",
+      "metric_divisor_cm3_per_kg": 1000,
+      "kg_per_cbm": 1000.0,
+      "imperial_divisor_in3_per_lb": null,
+      "chargeable_basis": "max(actual_weight_metric_tons, volume_cbm) in Revenue Tons (W/M 1:1)",
+      "typical_carriers": "NVOCC and ocean LCL consolidators worldwide",
+      "standard_reference": "Standard maritime LCL W/M convention (1 CBM = 1,000 kg)"
+    },
+    {
+      "mode_id": "road_ltl_europe",
+      "transport_mode": "Road Freight LTL (European Volumetric Standard)",
+      "metric_divisor_cm3_per_kg": 3000,
+      "kg_per_cbm": 333.33,
+      "imperial_divisor_in3_per_lb": null,
+      "chargeable_basis": "max(actual_weight_kg, volume_cbm * 333.33)",
+      "typical_carriers": "European cross-border LTL road freight networks",
+      "standard_reference": "Standard EU road freight volumetric ratio (1 CBM = 333 kg)"
+    }
+  ],
+  "us_cbp_statutory_fees": [
+    {
+      "fee": "MPF (Merchandise Processing Fee)",
+      "fiscal_year": "FY2026 (Oct 2025 – Sep 2026)",
+      "rate_pct": 0.3464,
+      "min_usd": 33.58,
+      "max_usd": 651.5,
+      "applicable_modes": "All formal US import entries (ocean, air, truck, rail)",
+      "statute": "19 U.S.C. § 58c"
+    },
+    {
+      "fee": "MPF (Merchandise Processing Fee)",
+      "fiscal_year": "FY2027 (Effective Oct 1, 2026)",
+      "rate_pct": 0.3464,
+      "min_usd": 34.58,
+      "max_usd": 670.86,
+      "applicable_modes": "All formal US import entries (ocean, air, truck, rail)",
+      "statute": "19 U.S.C. § 58c"
+    },
+    {
+      "fee": "HMF (Harbor Maintenance Fee)",
+      "fiscal_year": "2026 / 2027 (Statutory)",
+      "rate_pct": 0.125,
+      "min_usd": 0.0,
+      "max_usd": null,
+      "applicable_modes": "Waterborne commercial vessel imports only (exempt: air, rail, truck)",
+      "statute": "19 U.S.C. § 58c(a)(10)"
+    }
+  ]
+}

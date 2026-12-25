@@ -1,0 +1,4 @@
+scenario_id,commodity_label,origin_country,origin_port,destination_us_port,incoterm,transport_mode,volume_cbm,gross_weight_kg,lcl_chargeable_revenue_tons,equivalent_air_iata_chargeable_kg,units,fob_value_usd,freight_usd,insurance_usd,ordinary_duty_pct,additional_section301_pct,total_duties_usd,mpf_usd,hmf_usd,landed_lot_total_usd,landed_per_unit_exact_usd,landed_per_unit_display_usd
+ceramics_vn_uslax,Ceramics,VN,Ho Chi Minh City (VNSGN),Los Angeles (USLAX),FOB,ocean_lcl,2.8,420,2.8,466.68,200,4000.0,650.0,50.0,5.0,0.0,200.0,40.0,5.0,4945.0,24.725,24.72
+textiles_in_usewr,Textiles,IN,Nhava Sheva (INNSA),Newark (USEWR),FOB,ocean_lcl,3.4,510,3.4,566.68,500,5000.0,400.0,90.0,8.0,0.0,400.0,45.0,0.0,5935.0,11.87,11.87
+hardware_cn_uslgb,Hardware,CN,Shenzhen (CNSZX),Long Beach (USLGB),FOB,ocean_lcl,4.1,880,4.1,880,250,6200.0,850.0,120.0,3.0,7.5,651.0,50.0,8.0,7879.0,31.516,31.52

@@ -1,0 +1,7 @@
+pallet_id,name,length_mm,width_mm,standard_height_mm,length_in,width_in,footprint_m2,typical_tare_kg,safe_working_load_kg,max_static_load_kg,primary_region,standard_reference
+EUR1_EPAL,EUR 1 / EPAL Euro Pallet,1200,800,144,47.24,31.5,0.96,25,1500,5500,Europe (EPAL exchange standard),ISO 6780 / UIC 435-2 / EPAL
+US_GMA,North America GMA Standard Pallet (48×40 in),1219,1016,127,48.0,40.0,1.24,21,1500,4600,United States & Canada (Grocery / Retail / LTL),ISO 6780 / GMA (Consumer Brands Association)
+EUR3_INDUSTRIAL,ISO Industrial / EUR 3 / UK Standard Pallet,1200,1000,144,47.24,39.37,1.2,28,1500,4500,"Europe, United Kingdom & Asia",ISO 6780
+ASIA_1100,Asia Square Standard Pallet (T11),1100,1100,144,43.31,43.31,1.21,25,1000,4000,"Japan, South Korea & China",ISO 6780 / JIS Z 0601
+ANZ_1165,Australia / New Zealand Standard Pallet,1165,1165,150,45.87,45.87,1.36,33,2000,4000,Australia & New Zealand,ISO 6780 / AS 4068
+ISO_1067,ISO Square Pallet (42×42 in),1067,1067,127,42.0,42.0,1.14,22,1500,4500,"North America, Europe & Asia (Telecom / Paint)",ISO 6780
